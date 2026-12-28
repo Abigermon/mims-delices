@@ -1,0 +1,10 @@
+# Utile si l'hébergeur ouvre ce dossier au lieu de public/ : tout est renvoyé vers public/.
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(?!public/)(.*)$ public/$1 [L]
+</IfModule>
+<FilesMatch "^(config.*\.php|.*\.md|\.git.*)$">
+Require all denied
+</FilesMatch>

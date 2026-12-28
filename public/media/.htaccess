@@ -1,0 +1,8 @@
+# Seules les images créées par le site sont servies ici, jamais de code.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule !\.webp$ - [F]
+</IfModule>
+<FilesMatch "\.(php.*|phtml|phar|cgi|pl|py)$">
+Require all denied
+</FilesMatch>

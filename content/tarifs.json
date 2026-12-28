@@ -1,0 +1,531 @@
+{
+ "devise": "ILS (₪)",
+ "mention": "Parve / Halavi. Possibilité en version sans gluten.",
+ "gateaux_entremets": {
+  "parfums_3_au_choix": [
+   "Chocolat noir/lait/blanc",
+   "Café",
+   "Vanille",
+   "Caramel",
+   "Pralin",
+   "Spéculos",
+   "Cacahuète",
+   "Bueno crunchy (halavi)",
+   "Bégalé salé",
+   "Miel",
+   "Citron",
+   "Fruit de la passion",
+   "Pistache",
+   "Pécan",
+   "Noisette",
+   "Amande",
+   "Fruit des bois",
+   "Fraise",
+   "Cerise",
+   "Cassis",
+   "Mangue",
+   "Abricot"
+  ],
+  "note": "Possibilité de demander une couleur spécifique",
+  "supplement_sans_gluten": 50,
+  "plaque_de_voeux_10_mots_max": 10,
+  "deco_standard": [
+   {
+    "diametre_cm": 18,
+    "parts": "6-8",
+    "prix": 250
+   },
+   {
+    "diametre_cm": 20,
+    "parts": "8-10",
+    "prix": 290
+   },
+   {
+    "diametre_cm": 22,
+    "parts": "10-12",
+    "prix": 330
+   },
+   {
+    "diametre_cm": 24,
+    "parts": "12-14",
+    "prix": 370
+   },
+   {
+    "diametre_cm": 26,
+    "parts": "14-16",
+    "prix": 410
+   }
+  ],
+  "deco_a_theme": [
+   {
+    "diametre_cm": 18,
+    "parts": "6-8",
+    "prix": 310
+   },
+   {
+    "diametre_cm": 20,
+    "parts": "8-10",
+    "prix": 350
+   },
+   {
+    "diametre_cm": 22,
+    "parts": "10-12",
+    "prix": 390
+   },
+   {
+    "diametre_cm": 24,
+    "parts": "12-14",
+    "prix": 430
+   },
+   {
+    "diametre_cm": 26,
+    "parts": "14-16",
+    "prix": 470
+   }
+  ],
+  "rectangulaire": [
+   {
+    "nom": "18/8 cm",
+    "prix": 200
+   },
+   {
+    "nom": "28/18 cm",
+    "prix": 280
+   }
+  ]
+ },
+ "tartes": {
+  "supplement_sans_gluten": 50,
+  "plaque_de_voeux_10_mots_max": 10,
+  "classique": {
+   "parfums": [
+    "Citron",
+    "Pomme",
+    "Frangipane poire",
+    "Pécan",
+    "Chocolat",
+    "Fruit de saison"
+   ],
+   "tailles": [
+    {
+     "diametre_cm": 18,
+     "parts": "4-6",
+     "prix": 190
+    },
+    {
+     "diametre_cm": 20,
+     "parts": "6-8",
+     "prix": 215
+    },
+    {
+     "diametre_cm": 22,
+     "parts": "8-10",
+     "prix": 240
+    },
+    {
+     "diametre_cm": 24,
+     "parts": "10-12",
+     "prix": 265
+    },
+    {
+     "diametre_cm": 26,
+     "parts": "12-14",
+     "prix": 290
+    }
+   ]
+  },
+  "composee": {
+   "parfums_3_au_choix": [
+    "Chocolat noir/lait/blanc",
+    "Café",
+    "Vanille",
+    "Caramel",
+    "Pralin",
+    "Spéculos",
+    "Cacahuète",
+    "Bueno crunchy (halavi)",
+    "Bégalé salé",
+    "Miel",
+    "Citron",
+    "Fruit de la passion",
+    "Pistache",
+    "Pécan",
+    "Noisette",
+    "Amande",
+    "Fruit des bois",
+    "Fraise",
+    "Cerise",
+    "Cassis",
+    "Mangue",
+    "Abricot"
+   ],
+   "tailles": [
+    {
+     "diametre_cm": 18,
+     "parts": "4-6",
+     "prix": 225
+    },
+    {
+     "diametre_cm": 20,
+     "parts": "6-8",
+     "prix": 265
+    },
+    {
+     "diametre_cm": 22,
+     "parts": "8-10",
+     "prix": 300
+    },
+    {
+     "diametre_cm": 24,
+     "parts": "10-12",
+     "prix": 340
+    },
+    {
+     "diametre_cm": 26,
+     "parts": "12-14",
+     "prix": 380
+    }
+   ]
+  },
+  "rectangulaire_19x9": [
+   {
+    "nom": "Standard",
+    "prix": 190
+   },
+   {
+    "nom": "Composée",
+    "prix": 270
+   }
+  ],
+  "number_cake_ou_lettre": [
+   {
+    "nom": "Un chiffre",
+    "M": 210,
+    "L": 290
+   },
+   {
+    "nom": "Deux chiffres",
+    "M": 380,
+    "L": 470
+   }
+  ]
+ },
+ "pieces_individuelles": {
+  "tartelette": [
+   {
+    "nom": "Chocolat caramel",
+    "prix": 6.5
+   },
+   {
+    "nom": "Citron",
+    "prix": 6.5
+   },
+   {
+    "nom": "Pralin croustillant",
+    "prix": 6.5
+   },
+   {
+    "nom": "Amandine poire",
+    "prix": 6.5
+   },
+   {
+    "nom": "Pistache chocolat blanc",
+    "prix": 7.5
+   },
+   {
+    "nom": "Vanille fruit rouge",
+    "prix": 7.5
+   },
+   {
+    "nom": "Mangue begalé crunchy",
+    "prix": 7.5
+   },
+   {
+    "nom": "Mont blanc",
+    "prix": 7.5
+   },
+   {
+    "nom": "Crumble pomme",
+    "prix": 6.5
+   }
+  ],
+  "eclair_choux_gland": [
+   {
+    "nom": "Vanille",
+    "prix": 6.5
+   },
+   {
+    "nom": "Chocolat",
+    "prix": 6.5
+   },
+   {
+    "nom": "Café",
+    "prix": 6.5
+   },
+   {
+    "nom": "Caramel",
+    "prix": 7.5
+   },
+   {
+    "nom": "Pistache",
+    "prix": 7.5
+   },
+   {
+    "nom": "Fraise",
+    "prix": 7.5
+   },
+   {
+    "nom": "Abricot",
+    "prix": 7.5
+   },
+   {
+    "nom": "Cassis",
+    "prix": 7.5
+   },
+   {
+    "nom": "Pralin",
+    "prix": 6.5
+   },
+   {
+    "nom": "Spéculos",
+    "prix": 6.5
+   }
+  ],
+  "entremet": {
+   "minimum": {
+    "petits_fours": 20,
+    "moyen_3_7": 14
+   },
+   "lignes": [
+    {
+     "nom": "Opéra café chocolat",
+     "petits_fours": 8,
+     "moyen_3_7": 12
+    },
+    {
+     "nom": "Caramel salé noisette",
+     "petits_fours": 8,
+     "moyen_3_7": 12
+    },
+    {
+     "nom": "Citron fruit rouge",
+     "petits_fours": 8,
+     "moyen_3_7": 12
+    },
+    {
+     "nom": "Mangue passion",
+     "petits_fours": 8,
+     "moyen_3_7": 12
+    }
+   ]
+  },
+  "dome_bouchee": {
+   "minimum_par_parfum": 15,
+   "lignes": [
+    {
+     "nom": "Chocolat intense",
+     "prix": 7.5
+    },
+    {
+     "nom": "Caramel cacahouète",
+     "prix": 7.5
+    },
+    {
+     "nom": "Crumbo vanille cerise",
+     "prix": 7.5
+    },
+    {
+     "nom": "Maypel spéculos",
+     "prix": 7.5
+    }
+   ]
+  },
+  "verrines": {
+   "minimum_par_parfum": 15,
+   "lignes": [
+    {
+     "nom": "Trio chocolat",
+     "prix": 11
+    },
+    {
+     "nom": "Vanille pistache fruit rouge",
+     "prix": 11
+    },
+    {
+     "nom": "Exotique",
+     "prix": 11
+    },
+    {
+     "nom": "Caramel pécan chocolat",
+     "prix": 11
+    },
+    {
+     "nom": "Citron fraise",
+     "prix": 11
+    }
+   ]
+  },
+  "macaron": {
+   "minimum_par_parfum": 24,
+   "lignes": [
+    {
+     "nom": "Standard",
+     "prix": 6.5
+    },
+    {
+     "nom": "Décoré",
+     "prix": 7.5
+    },
+    {
+     "nom": "Debout",
+     "prix": 8
+    },
+    {
+     "nom": "Diamant",
+     "prix": 9
+    },
+    {
+     "nom": "Mini",
+     "prix": 4
+    }
+   ]
+  },
+  "autres": {
+   "note": "Minimum quantité/sorte",
+   "lignes": [
+    {
+     "nom": "Cup cake personnalisé",
+     "prix": 10
+    },
+    {
+     "nom": "Meringue personnalisée",
+     "prix": 6
+    },
+    {
+     "nom": "Lolly Pop",
+     "prix": 12
+    },
+    {
+     "nom": "Biscuit crunch personnalisé",
+     "prix": 7
+    },
+    {
+     "nom": "Donut",
+     "prix": 6.5
+    },
+    {
+     "nom": "Magnum standard",
+     "prix": 15
+    },
+    {
+     "nom": "Magnum mini",
+     "prix": 11
+    }
+   ]
+  },
+  "chocolat": [
+   {
+    "nom": "Rocher Ferrero",
+    "prix": 6.5
+   },
+   {
+    "nom": "Rocher Ferrero sur une base",
+    "prix": 7.5
+   },
+   {
+    "nom": "Verre chocolat cacahouète",
+    "prix": 8
+   },
+   {
+    "nom": "Perline de chocolat",
+    "prix": 6.5
+   },
+   {
+    "nom": "Truffes au chocolat",
+    "prix": 7.5
+   }
+  ]
+ },
+ "receptions": {
+  "beignets": [
+   {
+    "nom": "Plateau de 20 unités",
+    "prix": 140
+   }
+  ],
+  "petits_fours_sales": [
+   {
+    "nom": "Plateau de 25 pièces",
+    "prix": 220
+   },
+   {
+    "nom": "Plateau de 30 pièces",
+    "prix": 260
+   },
+   {
+    "nom": "Plateau de 35 pièces",
+    "prix": 300
+   }
+  ],
+  "petits_fours_sucres": [
+   {
+    "nom": "Plateau de 24 pièces",
+    "prix": 180
+   },
+   {
+    "nom": "Plateau de 30 pièces",
+    "prix": 210
+   },
+   {
+    "nom": "Plateau de 36 pièces",
+    "prix": 245
+   }
+  ]
+ },
+ "petit_dejeuner": {
+  "mini_viennoiseries_halavi": [
+   {
+    "nom": "Pain au chocolat",
+    "prix": 6.5
+   },
+   {
+    "nom": "Croissant",
+    "prix": 6
+   },
+   {
+    "nom": "Brioche",
+    "prix": 6
+   },
+   {
+    "nom": "Pain au raisin",
+    "prix": 7.5
+   },
+   {
+    "nom": "Chausson aux pommes",
+    "prix": 7.5
+   },
+   {
+    "nom": "Chouquette (gros)",
+    "prix": 3.5
+   }
+  ],
+  "biscuits_parve": [
+   {
+    "nom": "Cookies, croquants, rousquettes (boîte de 750 g)",
+    "prix": 55
+   },
+   {
+    "nom": "Biscuits aux dattes (boîte de 800 g)",
+    "prix": 65
+   },
+   {
+    "nom": "Muffin choco cœur coulant chocolat ×10",
+    "prix": 65
+   },
+   {
+    "nom": "Muffin vanille cœur praliné ×10",
+    "prix": 70
+   }
+  ]
+ }
+}

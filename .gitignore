@@ -1,0 +1,8 @@
+/data/*
+!/data/.htaccess
+/public/media/*
+!/public/media/.htaccess
+config.php
+*.log
+Thumbs.db
+.DS_Store

@@ -1,0 +1,14 @@
+[
+ {"slug":"gateau","fr":"Gâteau","he":"עוגות","en":"Cakes","sous":[{"slug":"entremet-standard","fr":"Entremet standard","he":"אנטרמה סטנדרטי","en":"Standard entremet","photos":["gateau.jpg","mazal-tov.jpg"]},{"slug":"entremet-theme","fr":"Entremet à thème","he":"אנטרמה בעיצוב אישי","en":"Themed entremet","photos":["mazal-tov.jpg"]}]},
+ {"slug":"tartes","fr":"Tartes","he":"טארטים","en":"Tarts","sous":[{"slug":"tarte-classique","fr":"Classique","he":"קלאסי","en":"Classic","photos":["tarte.jpg"]},{"slug":"tarte-composee","fr":"Composée","he":"מורכב","en":"Composed"}]},
+ {"slug":"vitrine","fr":"Gâteau de vitrine","he":"עוגות ראווה","en":"Showcase cakes"},
+ {"slug":"petits-fours-sucres","fr":"Petits fours sucrés","he":"פטיפורים מתוקים","en":"Sweet petits fours"},
+ {"slug":"petits-fours-sales","fr":"Petits fours salés","he":"פטיפורים מלוחים","en":"Savoury petits fours"},
+ {"slug":"verrines","fr":"Verrines","he":"כוסות קינוח","en":"Verrines"},
+ {"slug":"viennoiseries","fr":"Viennoiseries","he":"מאפי בוקר","en":"Viennoiseries"},
+ {"slug":"piece-montee","fr":"Pièce montée","he":"פיאס מונטה","en":"Pièce montée"},
+ {"slug":"chocolat","fr":"Chocolat","he":"שוקולד","en":"Chocolate"},
+ {"slug":"special-fete","fr":"Spécial fête","he":"מיוחד לחגים","en":"Holiday specials","sous":[{"slug":"rosh-hashana","fr":"Rosh Hashana","he":"ראש השנה","en":"Rosh Hashanah"},{"slug":"hanouca","fr":"Hanouca","he":"חנוכה","en":"Hanukkah"},{"slug":"pessah","fr":"Pessah","he":"פסח","en":"Passover"},{"slug":"chavouot","fr":"Chavouot","he":"שבועות","en":"Shavuot"}]},
+ {"slug":"sans-gluten","fr":"Sans gluten","he":"ללא גלוטן","en":"Gluten-free"},
+ {"slug":"autre","fr":"Autre","he":"אחר","en":"Other"}
+]

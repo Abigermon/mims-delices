@@ -1,0 +1,85 @@
+{
+ "nom": "Mims Délices",
+ "langue": "Français",
+ "commun": {
+  "badats_bandeau": "Ingrédients Badats", "badats_lien": "Consulter", "badats_titre": "Recommandation Rabbinique",
+  "badats_alt": "Recommandation rabbinique, document original en hébreu",
+  "menu": "Menu", "fermer": "Fermer", "aller_contenu": "Aller au contenu", "langues": "Choix de la langue",
+  "whatsapp": "Commander sur WhatsApp", "droits": "Mims Délices — Tous droits réservés",
+  "mentions": "Mentions légales", "cgv": "CGV", "instagram": "Instagram", "nouvel_onglet": "nouvel onglet"
+ },
+ "nav": {"accueil": "Accueil", "a-propos": "À propos", "livraison": "Service livraison", "tarifs": "Liste de prix", "contact": "Contact"},
+ "meta": {
+  "accueil": ["Mims Délices, pâtisserie sur mesure", "Une réception, un anniversaire ou un bon dessert : Mims Délices est à votre écoute pour vous régaler."],
+  "a-propos": ["À propos", "La pâtisserie française, imaginée pour vous. Une passion révélée, un savoir-faire façonné au fil des années."],
+  "livraison": ["Service livraison", "Une logistique rigoureuse et adaptée pour que chaque création arrive dans un état d’absolue perfection."],
+  "tarifs": ["Liste de prix", "Gâteaux, tartes, pièces individuelles, réceptions et petit-déjeuner. Parve / Halavi. Possibilité en version sans gluten."],
+  "contact": ["Contact", "Pour toute commande personnalisée, question sur nos créations ou demande d’information."],
+  "mentions-legales": ["Mentions légales", "Mentions légales du site Mims Délices."],
+  "cgv": ["Conditions générales de vente", "Conditions générales de vente de Mims Délices."],
+  "introuvable": ["Page introuvable", "Cette page n’existe pas."]
+ },
+ "accueil": {
+  "titre": ["Sublimez vos événements", "avec nos créations uniques"], "sous_titre": "L'Art de la Pâtisserie sur Mesure",
+  "intro": ["Une réception, un anniversaire ou un bon dessert,", "bienvenue sur notre boutique pour faire votre choix.", "*Mims Délices* est à votre écoute pour vous régaler."],
+  "categories": "Nos catégories", "categories_sous_titre": "Découvrez nos créations par collection",
+  "recherche": "Rechercher une catégorie (ex : gateau, tarte, fete)", "recherche_court": "Rechercher une catégorie",
+  "aucune": "Aucune catégorie trouvée", "agrandir": "Agrandir la photo", "retour_photos": "Retour aux photos",
+  "photo": "Photo", "carrousel": "Nos créations en photos", "bientot": "Photo à venir"
+ },
+ "a_propos": {
+  "titre": ["L’Art de la Pâtisserie", "sur Mesure"], "sous_titre": "La pâtisserie française, imaginée pour vous.",
+  "accroche": "« Une passion révélée, un savoir-faire façonné au fil des années. »", "toque": "Toque de pâtissier dessinée au trait noir",
+  "origines_titre": "Les Origines d’une Vocation",
+  "origines": [
+   "Tout a commencé lors de mon premier Chabbat après mon Alyah. Sans four, j’ai confié la cuisson de ma tarte à une voisine, à qui j’en ai également offert une. De cette simple attention est née une première commande : réaliser le buffet d’une cérémonie de fiançailles.",
+   "Son succès a révélé une passion insoupçonnée et un véritable talent naturel pour la pâtisserie."],
+  "parcours_titre": "Parcours & exigence", "parcours_sous_titre": "Un savoir-faire construit avec passion",
+  "etapes": [
+   ["Ness’Kitchen", "Jérusalem", "Formation supervisée par le chef pâtissier Claude Bensimon"], ["France", "", "Plusieurs formations"],
+   ["Courcelles Pâtisserie", "", "Jusqu’au poste de sous-cheffe"], ["Jacob’s", "", "Cheffe pâtissière"],
+   ["Hôtels", "France, Suisse, Italie", "Cheffe pâtissière, notamment durant Pessah"]],
+  "parcours_gauche": [
+   "Pour approfondir ce talent, j’ai suivi une formation chez Ness’Kitchen, à Jérusalem, sous la supervision du chef pâtissier Claude Bensimon, avant d’enrichir mon parcours par plusieurs formations en France.",
+   "Mon expérience m’a ensuite menée chez Courcelles Pâtisserie, où j’ai évolué jusqu’au poste de sous-cheffe, puis chez Jacob’s en tant que cheffe pâtissière."],
+  "parcours_droite": [
+   "J’ai également exercé comme cheffe pâtissière dans des hôtels en France, en Suisse et en Italie, notamment durant Pessah, une période qui exige une parfaite maîtrise des contraintes alimentaires et de la cacherout. Ces expériences m’ont amenée à gérer des productions d’envergure, pouvant atteindre 400 personnes.",
+   "Au fil des années, j’ai développé mon propre répertoire de recettes, fruit de recherches, d’expérimentations et d’une connaissance approfondie des matières premières."],
+  "maison_titre": "Mims Délices", "maison_sous_titre": "La pâtisserie sur mesure", "maison_photo": "Une création Mims Délices",
+  "maison": [
+   "Créée en 2016, Mims Délices est née de l’envie de donner libre cours à ma créativité et de proposer des créations uniques, pensées pour chaque client.",
+   "Halavi ou Parve, avec ou sans sucre, avec ou sans gluten : mes recettes s’adaptent à vos envies et aux exigences de la cacherout, sans compromis sur le goût, les textures et le plaisir.",
+   "Gâteaux d’anniversaire, pièces montées, desserts raffinés ou créations événementielles : chaque réalisation est imaginée selon vos souhaits, jusque dans les moindres détails — saveurs, formes, couleurs, textures et décoration.",
+   "Ma priorité : Allier excellence gustative, élégance visuelle et accompagnement personnalisé, en privilégiant la qualité à la quantité.",
+   "Passionnée de photographie, je partage mes réalisations telles qu’elles sont, sans retouche du produit par Photoshop, pour vous offrir un aperçu authentique de mon travail."],
+  "citation": "« Mims Délices, c’est un savoir-faire artisanal, des recettes personnelles et une créativité au service de vos envies. Chaque occasion est unique, chaque création raconte une histoire : la vôtre. »"
+ },
+ "livraison": {
+  "titre": ["Service livraison"], "sous_titre": "Une logistique rigoureuse et adaptée pour que chaque création arrive dans un état d'absolue perfection.",
+  "transport_titre": "Un transport soigné",
+  "transport": "Parce qu'une pâtisserie d'exception demande une attention de chaque instant, nos livraisons sont effectuées dans des conditions optimales de transport, garantissant le respect de la chaîne du froid et la tenue irréprochable des décors.",
+  "zones_titre": "Zones desservies",
+  "zones": "Nous livrons vos commandes sur mesure directement à votre domicile ou sur le lieu de vos évènements. Les créations peuvent également être retirées directement auprès de notre atelier sur rendez-vous.",
+  "zones_precises": "Zones précises :", "zones_liste": "à compléter",
+  "citation": "« Le respect du produit s'étend jusqu'à son arrivée entre vos mains. »"
+ },
+ "tarifs": {"titre": ["Liste de prix"], "mention": "Parve / Halavi. Possibilité en version sans gluten.", "rubriques": "Rubriques des tarifs"},
+ "contact": {
+  "titre": ["Me Contacter"],
+  "intro": "Pour toute commande personnalisée, question sur nos créations ou demande d’information, notre atelier vous répond avec la plus grande attention.",
+  "telephone": "Téléphone / WhatsApp", "mail": "Mail", "instagram": "Instagram",
+  "champ_nom": "Nom", "champ_email": "Email", "champ_telephone": "Téléphone", "champ_message": "Message", "envoyer": "Envoyer",
+  "merci": "Merci, votre message est bien envoyé.", "erreur_champs": "Merci de vérifier les champs signalés.",
+  "erreur_nom": "Indiquez votre nom.", "erreur_email": "Indiquez une adresse email valide.", "erreur_telephone": "Ce numéro ne semble pas valide.", "erreur_message": "Écrivez votre message (10 caractères au moins).",
+  "erreur_envoi": "Votre message n’a pas pu être envoyé. Écrivez-nous sur WhatsApp ou par mail.",
+  "erreur_jeton": "La page est restée ouverte trop longtemps. Merci d’envoyer à nouveau.", "erreur_limite": "Trop de messages envoyés. Réessayez plus tard ou écrivez-nous sur WhatsApp.",
+  "piege": "Ne pas remplir ce champ",
+  "citation": "« Commandes sur mesure à effectuer de préférence plusieurs jours à l'avance pour garantir la perfection de vos événements. »"
+ },
+ "legal": {
+  "a_completer": "À compléter",
+  "mentions_titre": ["Mentions légales"], "mentions": ["Éditeur du site", "Responsable de la publication", "Hébergeur", "Propriété intellectuelle", "Données personnelles"],
+  "cgv_titre": ["Conditions générales", "de vente"], "cgv": ["Commandes", "Prix et paiement", "Délais", "Livraison et retrait", "Annulation", "Allergènes et cacherout", "Réclamations"]
+ },
+ "introuvable": {"titre": ["Page introuvable"], "texte": "Cette page n’existe pas ou a changé d’adresse.", "retour": "Retour à l’accueil"}
+}

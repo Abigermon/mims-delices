@@ -1,0 +1,85 @@
+{
+ "nom": "Mims Délices",
+ "langue": "English",
+ "commun": {
+  "badats_bandeau": "Badatz ingredients", "badats_lien": "View", "badats_titre": "Rabbinical Recommendation",
+  "badats_alt": "Rabbinical recommendation, original document in Hebrew",
+  "menu": "Menu", "fermer": "Close", "aller_contenu": "Skip to content", "langues": "Choose a language",
+  "whatsapp": "Order on WhatsApp", "droits": "Mims Délices — All rights reserved",
+  "mentions": "Legal notice", "cgv": "Terms of sale", "instagram": "Instagram", "nouvel_onglet": "new tab"
+ },
+ "nav": {"accueil": "Home", "a-propos": "About", "livraison": "Delivery", "tarifs": "Price list", "contact": "Contact"},
+ "meta": {
+  "accueil": ["Mims Délices, bespoke French pastry", "A reception, a birthday or simply a good dessert: Mims Délices is here to delight you."],
+  "a-propos": ["About", "French pastry, imagined for you. A passion revealed, a craft refined over the years."],
+  "livraison": ["Delivery", "Careful, tailored logistics so that every creation arrives in perfect condition."],
+  "tarifs": ["Price list", "Cakes, tarts, individual pieces, receptions and breakfast. Parve / Halavi. Gluten-free version available."],
+  "contact": ["Contact", "For any bespoke order, question about our creations or request for information."],
+  "mentions-legales": ["Legal notice", "Legal notice of the Mims Délices website."],
+  "cgv": ["Terms of sale", "Mims Délices terms of sale."],
+  "introuvable": ["Page not found", "This page does not exist."]
+ },
+ "accueil": {
+  "titre": ["Elevate your events", "with our unique creations"], "sous_titre": "The Art of Bespoke Pastry",
+  "intro": ["A reception, a birthday or simply a good dessert,", "welcome to our boutique to make your choice.", "*Mims Délices* is here to delight you."],
+  "categories": "Our categories", "categories_sous_titre": "Discover our creations by collection",
+  "recherche": "Search a category (e.g. cake, tart, holiday)", "recherche_court": "Search a category",
+  "aucune": "No category found", "agrandir": "Enlarge the photo", "retour_photos": "Back to photos",
+  "photo": "Photo", "carrousel": "Our creations in pictures", "bientot": "Photo coming soon"
+ },
+ "a_propos": {
+  "titre": ["The Art", "of Bespoke Pastry"], "sous_titre": "French pastry, imagined for you.",
+  "accroche": "“A passion revealed, a craft refined over the years.”", "toque": "Chef’s hat drawn in black line",
+  "origines_titre": "The Origins of a Calling",
+  "origines": [
+   "It all began on my first Shabbat after my Aliyah. Without an oven, I asked a neighbour to bake my tart, and offered her one as well. From this simple gesture came a first order: preparing the buffet for an engagement party.",
+   "Its success revealed an unsuspected passion and a genuine natural talent for pastry."],
+  "parcours_titre": "Path & high standards", "parcours_sous_titre": "A craft built with passion",
+  "etapes": [
+   ["Ness’Kitchen", "Jerusalem", "Training supervised by pastry chef Claude Bensimon"], ["France", "", "Several training courses"],
+   ["Courcelles Pâtisserie", "", "Rising to sous-chef"], ["Jacob’s", "", "Pastry chef"],
+   ["Hotels", "France, Switzerland, Italy", "Pastry chef, notably during Passover"]],
+  "parcours_gauche": [
+   "To develop this talent, I trained at Ness’Kitchen in Jerusalem, under the supervision of pastry chef Claude Bensimon, before enriching my experience with several training courses in France.",
+   "My path then led me to Courcelles Pâtisserie, where I rose to the position of sous-chef, and then to Jacob’s as pastry chef."],
+  "parcours_droite": [
+   "I have also worked as a pastry chef in hotels in France, Switzerland and Italy, notably during Passover, a period that demands perfect command of dietary restrictions and kashrut. These experiences led me to manage large-scale productions, for up to 400 people.",
+   "Over the years, I have developed my own repertoire of recipes, the fruit of research, experimentation and an in-depth knowledge of ingredients."],
+  "maison_titre": "Mims Délices", "maison_sous_titre": "Bespoke pastry", "maison_photo": "A Mims Délices creation",
+  "maison": [
+   "Founded in 2016, Mims Délices was born of the desire to give free rein to my creativity and to offer unique creations, designed for each client.",
+   "Halavi or Parve, with or without sugar, with or without gluten: my recipes adapt to your wishes and to the requirements of kashrut, with no compromise on taste, texture or pleasure.",
+   "Birthday cakes, pièces montées, refined desserts or event creations: each one is imagined according to your wishes, down to the smallest detail — flavours, shapes, colours, textures and decoration.",
+   "My priority: combining excellent taste, visual elegance and personal attention, favouring quality over quantity.",
+   "Passionate about photography, I share my creations just as they are, without retouching the product in Photoshop, to give you an authentic view of my work."],
+  "citation": "“Mims Délices is artisanal craftsmanship, personal recipes and creativity at the service of your wishes. Every occasion is unique, every creation tells a story: yours.”"
+ },
+ "livraison": {
+  "titre": ["Delivery service"], "sous_titre": "Careful, tailored logistics so that every creation arrives in perfect condition.",
+  "transport_titre": "Careful transport",
+  "transport": "Because exceptional pastry demands attention at every moment, our deliveries are made in optimal transport conditions, ensuring that the cold chain is respected and that decorations stay flawless.",
+  "zones_titre": "Areas served",
+  "zones": "We deliver your bespoke orders directly to your home or to your event venue. Creations can also be collected directly from our workshop by appointment.",
+  "zones_precises": "Exact areas:", "zones_liste": "to be completed",
+  "citation": "“Respect for the product extends until it reaches your hands.”"
+ },
+ "tarifs": {"titre": ["Price list"], "mention": "Parve / Halavi. Gluten-free version available.", "rubriques": "Price list sections"},
+ "contact": {
+  "titre": ["Contact Me"],
+  "intro": "For any bespoke order, question about our creations or request for information, our workshop will answer you with the greatest care.",
+  "telephone": "Phone / WhatsApp", "mail": "Email", "instagram": "Instagram",
+  "champ_nom": "Name", "champ_email": "Email", "champ_telephone": "Phone", "champ_message": "Message", "envoyer": "Send",
+  "merci": "Thank you, your message has been sent.", "erreur_champs": "Please check the highlighted fields.",
+  "erreur_nom": "Please enter your name.", "erreur_email": "Please enter a valid email address.", "erreur_telephone": "This number does not look valid.", "erreur_message": "Please write your message (at least 10 characters).",
+  "erreur_envoi": "Your message could not be sent. Please write to us on WhatsApp or by email.",
+  "erreur_jeton": "The page was open for too long. Please send again.", "erreur_limite": "Too many messages sent. Try again later or write to us on WhatsApp.",
+  "piege": "Leave this field empty",
+  "citation": "“Bespoke orders are best placed several days in advance to guarantee the perfection of your events.”"
+ },
+ "legal": {
+  "a_completer": "To be completed",
+  "mentions_titre": ["Legal notice"], "mentions": ["Site publisher", "Publication manager", "Hosting provider", "Intellectual property", "Personal data"],
+  "cgv_titre": ["Terms of sale"], "cgv": ["Orders", "Prices and payment", "Lead times", "Delivery and collection", "Cancellation", "Allergens and kashrut", "Complaints"]
+ },
+ "introuvable": {"titre": ["Page not found"], "texte": "This page does not exist or has moved.", "retour": "Back to home"}
+}
