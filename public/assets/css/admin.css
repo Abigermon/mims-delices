@@ -68,5 +68,5 @@ summary{min-height:44px;line-height:44px;cursor:pointer;color:var(--brun)}
 .notes{margin-top:8px}
 fieldset{border:0;border-top:1px solid var(--or);padding:0 0 18px;margin:0}
 legend{font-weight:600;padding:12px 0 0}
-.enregistrer{position:sticky;bottom:0;margin-top:26px;padding:12px 0;background:var(--ivoire)}
+.enregistrer{position:sticky;z-index:1;bottom:0;margin:26px -4px 0;padding:12px 4px;background:var(--ivoire)}
 @media (min-width:700px){.photos{grid-template-columns:repeat(4,minmax(0,1fr))}.photos form{flex-wrap:wrap}}

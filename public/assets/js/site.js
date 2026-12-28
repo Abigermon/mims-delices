@@ -61,8 +61,10 @@ if (carrousel) {
     points.forEach((p, i) => i === n ? p.setAttribute('aria-current', 'true') : p.removeAttribute('aria-current'));
   };
   points.forEach((p, i) => p.addEventListener('click', () => aller(i)));
-  ['mouseenter', 'focusin'].forEach(t => carrousel.addEventListener(t, () => { pause = true; }));
-  ['mouseleave', 'focusout'].forEach(t => carrousel.addEventListener(t, () => { pause = false; }));
+  // Un doigt ne « quitte » jamais la photo : seuls la souris et le clavier mettent en pause.
+  carrousel.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') pause = true; });
+  carrousel.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) pause = true; });
+  ['pointerleave', 'focusout'].forEach(t => carrousel.addEventListener(t, () => { pause = false; }));
   if (points.length > 1) {
     setInterval(() => { if (!pause && !calme.matches && !document.hidden) aller((rang + 1) % points.length); }, 3000);
   }
